@@ -1,6 +1,6 @@
 # Step 00 notes: Readiness check
 
-Route: On my own
+Route: Semester edition
 Hours: 4
 
 ## Tool versions
@@ -16,11 +16,11 @@ Hours: 4
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Abhi nahi: `git status`, `git diff` aur `git restore` kar liye, commit, tag aur push baqi hain | Claude ke saath sabaq |
+| 1. Git and GitHub | Haan, madad ke saath: commit, push aur tag khud kiye | Claude ke saath sabaq |
 | 2. The terminal | Haan, madad ke saath | Claude ke saath sabaq |
-| 3. Reading TypeScript | Abhi nahi: khayal samajh aa gaya, code khud parhne ki mashq baqi hai | Claude ke saath sabaq aur `ts-practice` ki files |
-| 4. HTTP, JSON and APIs | Zyada tar: 200, 401, 404, header aur JSON samajh aa gaye, POST dobara dekhna hai | Claude ke saath sabaq |
-| 5. SQL basics | Haan, madad ke saath: JOIN dobara dekhna hai | Claude ke saath sabaq |
+| 3. Reading TypeScript | Kuch had tak: chhota code parh kar badal leta hoon, bara code abhi mushkil hai | Claude ke saath sabaq aur `ts-practice` ki files |
+| 4. HTTP, JSON and APIs | Haan, madad ke saath: GET aur POST bhi samajh aa gaye | Claude ke saath sabaq |
+| 5. SQL basics | Haan, madad ke saath: JOIN khud likhne ki mashq baqi hai | Claude ke saath sabaq |
 | 6. Keeping secrets safe | Haan, madad ke saath | Claude ke saath sabaq |
 | 7. Working with Claude in a Claude project | Haan, madad ke saath | Claude ke saath sabaq |
 
