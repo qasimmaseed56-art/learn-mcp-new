@@ -1,0 +1,2 @@
+# `npm run secrets:make` writes .dev.vars and .dev.vars.online for you. Never commit them.
+BETTER_AUTH_SECRET=
